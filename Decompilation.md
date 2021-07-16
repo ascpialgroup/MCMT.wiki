@@ -6,6 +6,6 @@ The source code is now into the _eclipse_ folder.
 
 If you have a problem, you can clean up all the decompiled source. Just execute _Cleanup.bat_ or _Cleanup.sh_, depending on your operating system.
 
-**Notice: you need to have the _java_ command in your path.**
+**_Notice: you need to have the _java_ command in your path._**
 
 **Congratulations, you have successfully decompiled Minecraft Classic using the Minecraft Classic Modding Toolset.**
