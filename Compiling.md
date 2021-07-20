@@ -1,7 +1,7 @@
 # Compiling
 Compiling is the last step of your mod creation.\
 You need to right-click the project. Select **Export** and select **JAR File**.\
-Then, in the **Select the resources to export**, search **io.github.ascpialgroup.mcmt** and uncheck it.* Press **finish**.\
+Then, in the **Select the resources to export**, search **io.github.ascpialgroup.mcmt** and uncheck it. Press **finish**.
 
 # Creating launcher version.
 To create the version that is recognized by the launcher, you need to create a profile, and select the version **0.0.11a**.\
